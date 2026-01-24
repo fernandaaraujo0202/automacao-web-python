@@ -1,5 +1,7 @@
 # Automação de cadastro em site
 
+![Status do Projeto](https://img.shields.io/badge/status-concluído-green)
+
 O arquivo "versao_1" deste projeto foi desenvolvida como parte de um curso, no qual o site de cadastro e o banco de dados utilizados foram previamente sugeridos pelo professor.
 O objetivo inicial era praticar automação de tarefas repetitivas em um formulário web.
 
@@ -13,7 +15,7 @@ Durante o desenvolvimento, foram identificados alguns problemas:
 
 A fim de trazer melhorias e solucionar os problemas (1) e (2), resolvi, de forma independente, criar o arquivo "versao_2" e usar os recursos da biblioteca **Selenium** para fazer a automação desses cadastos.
 
-O próximo passo é trazer a solução para um caso onde o banco de dados não está disponível localmente. 
+
 
 ## Como rodar: 
 
